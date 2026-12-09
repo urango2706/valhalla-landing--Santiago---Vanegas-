@@ -1,7 +1,3 @@
-# valhalla-landing--Santiago---Vanegas-
-Actividad Prueba técnica Riwi html, css
-
-
 # Valhalla Landing Page
 
 ## Descripción
